@@ -1,0 +1,1 @@
+export { Component as BoardsList } from "@/features/boards-list/boards-list.page";
